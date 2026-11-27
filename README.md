@@ -77,4 +77,4 @@ No installation is needed.
 ![Dark Mode - Dark](outputs/dark-mode-dark.png)
 
 ## GitHub Repository
-https://github.com/nishakaram/frontend-endterm-set-b2
+https://github.com/nishakaram/Frontend-End-Term
