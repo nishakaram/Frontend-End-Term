@@ -1,4 +1,6 @@
-# Front-End End-Term 2 - Set B2
+#This project is created by Nisha Karamchandani, bearing Registration no- PCEA24CS304
+
+# Front-End End-Term
 
 ## Project Description
 This project contains the two practical scenarios from **Front-End End-Term 2 (Set B2)**, built exactly as the question paper asks. Each scenario is a separate page, and a simple home page links to both.
