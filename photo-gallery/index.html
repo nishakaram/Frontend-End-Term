@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travel Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Travel Gallery</h1>
+
+  <!-- Six tiles. Each one has its own gradient set with the style attribute. -->
+  <div class="gallery">
+    <div class="tile" style="background: linear-gradient(135deg, #43cea2, #185a9d);">Mountain</div>
+    <div class="tile" style="background: linear-gradient(135deg, #36d1dc, #5b86e5);">Beach</div>
+    <div class="tile" style="background: linear-gradient(135deg, #56ab2f, #a8e063);">Forest</div>
+    <div class="tile" style="background: linear-gradient(135deg, #f7971e, #ffd200);">Desert</div>
+    <div class="tile" style="background: linear-gradient(135deg, #614385, #516395);">City</div>
+    <div class="tile" style="background: linear-gradient(135deg, #00c6ff, #0072ff);">Lake</div>
+  </div>
+
+  <!-- Lightbox: hidden at the start using the class "hidden" -->
+  <div id="lightbox" class="lightbox hidden">
+    <span id="close" class="close">&times;</span>
+    <div id="bigTile" class="big-tile"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

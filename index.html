@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Front-End End-Term 2 - Set B2</title>
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f3f6fc;
+      color: #111827;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 40px 16px;
+    }
+
+    h1 { margin: 0 0 6px; text-align: center; color: #1f3a8a; }
+    p.sub { margin: 0 0 32px; color: #555; text-align: center; }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+      width: 100%;
+      max-width: 720px;
+    }
+
+    .card {
+      display: block;
+      background: #ffffff;
+      color: inherit;
+      text-decoration: none;
+      padding: 32px 24px;
+      border-radius: 14px;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.16);
+    }
+
+    .card .tag { font-size: 13px; color: #2f6fdb; font-weight: bold; }
+    .card h2 { margin: 8px 0; font-size: 22px; }
+    .card p { margin: 0; color: #555; line-height: 1.5; }
+
+    @media (max-width: 600px) {
+      .cards { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <h1>Front-End End-Term 2 - Set B2</h1>
+  <p class="sub">HTML + CSS + JavaScript practical scenarios</p>
+
+  <div class="cards">
+    <a class="card" href="photo-gallery/index.html">
+      <span class="tag">Scenario 1</span>
+      <h2>Photo Gallery with Pop-up Viewer</h2>
+      <p>Six gradient tiles in a grid. Click a tile to open it in a lightbox.</p>
+    </a>
+
+    <a class="card" href="dark-mode/index.html">
+      <span class="tag">Scenario 2</span>
+      <h2>Dark Mode Toggle</h2>
+      <p>A blog page with a button that switches themes and remembers the choice.</p>
+    </a>
+  </div>
+</body>
+</html>
